@@ -1,0 +1,91 @@
+footer{
+  background-color: #0056b3;
+  color: white;
+  margin-top: 80%;
+}
+ul {
+    list-style-type: none; 
+    padding: 2px;
+    margin: 2px;
+    
+  }
+  div{
+    margin:60px;
+  }
+  
+  .footer-list {
+    text-align: center;
+  }
+  
+  .footer-list li {
+    display: inline-block;  
+    margin: 0 20px;  
+    font-weight: bold;     
+  }
+  
+  .footer-list li a {
+    text-decoration: none;
+    color:white;
+    font-weight: bold;
+  }
+  
+  .footer-list li  {
+    color:white; 
+  }
+  
+
+  .footer-list ul {
+    margin-top: 10px;
+    padding-left: 20px;  
+    font-weight: bold ;
+  }
+  
+  .footer-list ul li {
+    display: block;  
+  } 
+  .footer-list ul li a {
+    font-weight: normal; 
+  }
+  
+  .footer-list ul li a:hover {
+    color: white; 
+  }
+  span{
+    display: inline-block;
+  }
+  .fa-facebook-f{
+    font-size: 20px;
+    margin-left:45%;
+    display: inline-block;
+  }
+  i{
+    font-size: 20px;
+    padding:5px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+  hr{
+    margin-right: 30px;
+    margin-left: 30px;
+  }
+  #id1{
+    margin-left:40%;
+  }
+  input{
+    margin-left: 20%;
+    font-size: 20px;
+  }
+  button{
+    font-size: 20px;
+    color: white;
+    background-color: red;
+    font-weight:300px;
+    padding:3px;
+  }
+  .fa-copyright{
+       font-size: 15px;
+  }
+  .c5{
+    margin-top: 70px;
+    font-weight: bold;
+  }
