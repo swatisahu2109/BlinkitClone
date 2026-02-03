@@ -5,8 +5,7 @@ function About5() {
     <div className="w-full flex flex-col gap-10 mt-10 relative">
       {/* Sirf Image Center */}
       <div className="flex justify-center">
-        <img src="about5.jpeg" alt="About" className="w-full max-w-5xl h-auto object-cover rounded-lg shadow-lg" 
-        />
+        <img src="about5.jpeg" alt="About" className="w-full max-w-5xl h-auto object-cover rounded-lg shadow-lg" />
       </div>
 
       {/* Heading */}

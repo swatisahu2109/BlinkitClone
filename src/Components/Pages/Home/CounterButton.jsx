@@ -10,7 +10,7 @@ function CounterButton() {
   
  const handleCountPlus = () => {
   setCount (count + 1)
- }
+ }  
 
  const handleCountMinus = () => {
   if (count>1){
@@ -29,7 +29,7 @@ function CounterButton() {
            <button onClick={handleCountMinus} className='font-bold text-[16px]'>-</button> 
             {count} 
            <button onClick={handleCountPlus} className='font-bold text-[16px]'>+</button> 
-            
+             
             </div>)
           : (<button onClick={addOpen} className='absolute -bottom-1.5 w-12 h-6 border border-green-200 text-[12px] text-green-600 bg-gray-100 rounded-md -mt-4 ml-24'>ADD</button>)}    
                 

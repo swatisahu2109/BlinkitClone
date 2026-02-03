@@ -16,7 +16,7 @@ import Careers7 from './Careers7'
 function CareersMain() {
   return (
     <>
-    <Navbar/>
+     <Navbar/>
      <Careers1/>
      <Careers2/>
      <Careers3/>
